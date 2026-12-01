@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Rune
+GenericName=Text Editor
+Comment=Lightweight text editor
+Exec=rune %F
+Icon=accessories-text-editor
+Terminal=false
+StartupNotify=true
+StartupWMClass=dev.rune.Editor
+Categories=Utility;TextEditor;GTK;
+MimeType=text/plain;text/markdown;text/x-markdown;application/json;application/x-yaml;application/yaml;text/x-yaml;application/toml;text/x-toml;application/xml;text/xml;text/x-log;text/x-python;text/x-python3;application/x-shellscript;text/x-shellscript;application/x-fishscript;text/x-rust;text/rust;text/x-go;text/x-java;text/x-kotlin;text/x-lua;text/x-perl;application/x-perl;text/x-ruby;application/x-ruby;application/x-php;text/x-php;text/x-patch;text/x-diff;text/x-makefile;text/x-qml;text/x-nix;text/x-meson;application/x-desktop;application/x-openvpn-profile;application/x-docbook+xml;text/x-tex;text/x-readme;
+Keywords=text;editor;notepad;

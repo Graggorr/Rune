@@ -1,0 +1,22 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Install dependencies
+        run: pacman -Syu --noconfirm --needed base-devel pkgconf gtk4 gtksourceview5 desktop-file-utils
+      - uses: actions/checkout@v4
+      - name: Build
+        run: make CFLAGS="-O2 -Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Werror"
+      - name: Validate desktop entry
+        run: desktop-file-validate dev.rune.Editor.desktop
